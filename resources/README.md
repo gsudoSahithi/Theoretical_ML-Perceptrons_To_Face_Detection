@@ -5,6 +5,25 @@ Hey everyone! 👋
 
 Here are some resources to help you get started with Python, its libraries, and Machine Learning. I've also listed the important topics to focus on under each resource based on the assignments.
 
+
+## 0. Git & GitHub
+
+Git and GitHub are essential tools for developers. They help you track changes in your code, manage different versions of a project, and collaborate with other developers.
+
+### 1. Learning Git
+
+🎥 **[Learn Git in 15 Minutes – Colt Steele](https://www.youtube.com/watch?v=USjZcfj8yxE)**
+
+Start with this video to understand Git and its basic commands.
+
+### 2. Learning GitHub
+
+🎥 **[Learn GitHub in 20 Minutes – Colt Steele](https://www.youtube.com/watch?v=nhNq2kIvi9s)**
+
+Learn how GitHub helps developers host projects and collaborate with others.
+
+The above videos will give you a basic understanding. Don't stop there! Explore other tutorials to understand the concepts better and learn different workflows
+
 ## 🐍 1. Python
 
 **Resource:** [W3Schools – Python Tutorial](https://www.w3schools.com/python/)
@@ -63,6 +82,13 @@ Some resources to help you understand the fundamental concepts of Machine Learni
 - [3Blue1Brown – Neural Networks Playlist](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 
 ---
+
+## 5. Mathematics Essentials(Optional)
+
+This book covers the essential math you need for this project. You don't have to read it all , it's merely provided for reference.
+
+-[Mathematics for Machine Learning](https://mml-book.github.io/book/mml-book.pdf)
+
 
 Start with these concepts and try implementing them yourself. You don't need to master everything before moving on to the assignments. Learn as you go!
 
